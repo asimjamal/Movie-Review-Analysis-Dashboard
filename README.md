@@ -19,7 +19,7 @@ The dataset contains:
 
 ```bash
 # Clone repo
-git clone https://github.com/<your-username>/movielens-eda.git
+git clone https://github.com/asimjamalmovielens-eda.git
 cd movielens-eda
 
 # Install dependencies
